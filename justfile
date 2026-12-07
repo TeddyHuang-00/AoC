@@ -39,6 +39,11 @@ POST_COMMIT := if path_exists(".jj") == "true" { "jj new" } else { ":" }
 _default:
     @just --choose
 
+[macos]
+_strip:
+    fd -t f -E target -E template -g "*.rs" -x sed -i '' -E "\#^[[:space:]]*// (TEMPLATE):#d"
+
+[linux]
 _strip:
     fd -t f -E target -E template -g "*.rs" -x sed -i -E "\#^[[:space:]]*// (TEMPLATE):#d"
 
