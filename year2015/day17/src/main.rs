@@ -43,7 +43,7 @@ impl Puzzle {
                     .or_insert_with(|| insert(last));
             }
         }
-        dp.get(&self.volume).map(eval).unwrap_or_default()
+        dp.get(&self.volume).map_or_default(eval)
     }
 }
 
@@ -72,8 +72,7 @@ impl Solution for Puzzle {
                 counts
                     .iter()
                     .min_by_key(|&(n, _)| n)
-                    .map(|(_, cnt)| *cnt)
-                    .unwrap_or_default()
+                    .map_or_default(|(_, cnt)| *cnt)
             },
         )
         .to_string()
