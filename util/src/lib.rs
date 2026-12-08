@@ -4,6 +4,7 @@
 #[macro_use]
 mod macros;
 
+pub mod fraction;
 pub mod hash;
 pub mod hasher;
 pub mod parser;

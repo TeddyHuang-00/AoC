@@ -868,6 +868,7 @@ dependencies = [
  "anyhow",
  "ndarray",
  "nom",
+ "num-integer",
  "paste",
  "seq-macro",
 ]
