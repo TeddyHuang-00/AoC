@@ -735,9 +735,9 @@ dependencies = [
 
 [[package]]
 name = "rust-fontconfig"
-version = "5.3.0"
+version = "5.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a995692b2df6d90ff159a516d8bc74d4f0ee3c211a36e0d9f2e62414ca6119cc"
+checksum = "432d509ae34e36ae1f5a8fc231908a9c6fba9dcc0fed0e1b012277beb019cd25"
 dependencies = [
  "mmapio",
 ]
