@@ -4,7 +4,7 @@ resolver = "3"
 
 [workspace.dependencies]
 anyhow = "1.0.104"
-itertools = "0.15.0"
+itertools = "0.16.0"
 ndarray = { version = "0.17.2", features = ["rayon"] }
 nom = "8.0.0"
 num-bigint = "0.5.1"
